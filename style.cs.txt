@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e9ebee, #d8dbe2);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  gap: 100px;
+}
+
+.text-section h1 {
+  color: #1877f2;
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.text-section p {
+  font-size: 20px;
+  color: #1c1e21;
+  width: 320px;
+}
+
+.login-section {
+  background: #fff;
+  padding: 25px 30px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  text-align: center;
+  width: 360px;
+}
+
+.login-section input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.login-section button {
+  width: 100%;
+  padding: 12px;
+  background-color: #1877f2;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  margin-top: 10px;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-section button:hover {
+  background-color: #166fe5;
+}
+
+.login-section a {
+  display: block;
+  color: #1877f2;
+  font-size: 14px;
+  margin-top: 12px;
+  text-decoration: none;
+}
+
+.login-section a:hover {
+  text-decoration: underline;
+}
+
+hr {
+  margin: 20px 0;
+  border: 0.5px solid #ddd;
+}
+
+.create-btn {
+  background-color: #42b72a;
+}
+
+.create-btn:hover {
+  background-color: #36a420;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  color: #555;
+}
